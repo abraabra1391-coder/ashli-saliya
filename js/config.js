@@ -118,18 +118,6 @@ window.WEDDING = {
     list: [
       {
         number: "01",
-        label: "Mehndi",
-        arabic: "حفل الحناء",
-        title: "Mehndi Ceremony",
-        venue: "Iqrit Grandeur Hills",
-        date: "Friday, 11 Dec 2026",
-        hijri: "2 Rajab 1448 AH",
-        time: "12:00 PM (Afternoon)",
-        place: "",
-        mapUrl: "https://maps.google.com/?q=Iqrit+Grandeur+Hills"
-      },
-      {
-        number: "02",
         label: "Nikah",
         arabic: "عقد النكاح",
         title: "Nikah Ceremony",
@@ -139,6 +127,18 @@ window.WEDDING = {
         time: "After Asar Namaz",
         place: "Ullal, Mangalore",
         mapUrl: "https://maps.google.com/?q=Seyyid+Madani+Dargah+and+Juma+Masjid+Ullal+Mangalore"
+      },
+      {
+        number: "02",
+        label: "Mehndi",
+        arabic: "حفل الحناء",
+        title: "Mehndi Ceremony",
+        venue: "Iqrit Grandeur Hills",
+        date: "Friday, 11 Dec 2026",
+        hijri: "2 Rajab 1448 AH",
+        time: "6:00 PM",
+        place: "",
+        mapUrl: "https://maps.google.com/?q=Iqrit+Grandeur+Hills"
       },
       {
         number: "03",
