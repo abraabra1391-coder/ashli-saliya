@@ -133,12 +133,12 @@ window.WEDDING = {
         label: "Mehndi",
         arabic: "حفل الحناء",
         title: "Mehndi Ceremony",
-        venue: "Iqrit Grandeur Hills",
+        venue: "Baithul Imaan",
         date: "Friday, 11 Dec 2026",
         hijri: "2 Rajab 1448 AH",
         time: "6:00 PM",
         place: "",
-        mapUrl: "https://maps.google.com/?q=Iqrit+Grandeur+Hills"
+        mapUrl: "https://maps.google.com/?q=Baithul+Imaan"
       },
       {
         number: "03",
